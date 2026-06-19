@@ -1,0 +1,15 @@
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\bin\Debug\net10.0\agendacita.exe
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\bin\Debug\net10.0\agendacita.deps.json
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\bin\Debug\net10.0\agendacita.runtimeconfig.json
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\bin\Debug\net10.0\agendacita.dll
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\bin\Debug\net10.0\agendacita.pdb
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.AssemblyInfoInputs.cache
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.AssemblyInfo.cs
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.csproj.CoreCompileInputs.cache
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.sourcelink.json
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.dll
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\refint\agendacita.dll
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.pdb
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\agendacita.genruntimeconfig.cache
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\Agenda de turno clinica\agendacita\obj\Debug\net10.0\ref\agendacita.dll
